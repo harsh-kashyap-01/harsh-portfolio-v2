@@ -1,19 +1,23 @@
 
-import './App.css'
+import './App.css';
+import { useState } from 'react';
 
-import Header from './Header/Header.jsx'
+import Header from './Header/Header.jsx';
 import Content from './Content/Content.jsx';
 
 function App() {
+    const [activePage, setActivePage] = useState('home');
 
+    return (
+        <>
+            <Header
+                activePage={activePage}
+                setActivePage={setActivePage}
+            />
 
-  return(
-    <>
-    <Header />
-    <Content/>
-
-    </>
-  );
+            <Content activePage={activePage} />
+        </>
+    );
 }
 
-export default App
+export default App;
