@@ -1,0 +1,18 @@
+
+:root{
+
+    --main-bg:#141414;
+    --main-border:#f7f4f463;
+    --font-clr:white;
+
+
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: var(--main-bg);
+}
+button{
+    cursor: pointer;
+}
