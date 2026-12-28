@@ -5,6 +5,7 @@
     padding: 10px;
     display: flex;
     flex-direction: column;
+    background-color: #141414;
 }
 .project_container sub{
     color: rgba(255, 255, 255, 0.521);

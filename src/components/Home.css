@@ -8,6 +8,7 @@
     flex-direction: column;
     flex-wrap: wrap;
     gap: 0;
+    background-color: #141414;
 }
 .home_container h6{
     margin: 0px;
